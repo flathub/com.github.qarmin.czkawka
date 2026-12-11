@@ -30,3 +30,4 @@ modules:
   - type: git
     url: https://github.com/qarmin/czkawka.git
     tag: "12.0.2"
+    commit: f9be31f586f9473a91b9fe3785b7ba76ddaecf44
