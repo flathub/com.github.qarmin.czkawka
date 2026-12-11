@@ -29,4 +29,4 @@ modules:
   - cargo-sources.json
   - type: git
     url: https://github.com/qarmin/czkawka.git
-    commit: 93b0733075e5ab073b012e3cea26e60d195019b9 # 10.0.0_flatpak branch
+    tag: "12.0.2"
