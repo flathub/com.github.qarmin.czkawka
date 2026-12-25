@@ -1,6 +1,6 @@
 app-id: com.github.qarmin.czkawka
 runtime: org.gnome.Platform
-runtime-version: '49' # Latest version can be obtained here https://flathub.org/apps/org.gnome.Platform
+runtime-version: '51' # Latest version can be obtained here https://flathub.org/apps/org.gnome.Platform
 sdk: org.gnome.Sdk
 sdk-extensions:
 - org.freedesktop.Sdk.Extension.rust-stable
@@ -29,4 +29,5 @@ modules:
   - cargo-sources.json
   - type: git
     url: https://github.com/qarmin/czkawka.git
-    commit: 93b0733075e5ab073b012e3cea26e60d195019b9 # 10.0.0_flatpak branch
+    tag: "12.0.2"
+    commit: f9be31f586f9473a91b9fe3785b7ba76ddaecf44
